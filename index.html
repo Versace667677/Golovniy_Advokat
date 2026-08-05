@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Адвокатське Бюро «Беллуччі» | Charli Bellucci</title>
+<meta name="description" content="Адвокатське Бюро «Беллуччі» — професійне об'єднання адвокатів. Якісна правова допомога, представництво інтересів та підготовка нового покоління адвокатів.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --bg: #f8f9fa;
+    --bg-alt: #eef0f2;
+    --surface: #ffffff;
+    --ink: #1a1d21;
+    --ink-soft: #525866;
+    --ink-faint: #8b92a5;
+    --primary: #1e293b;
+    --primary-light: #334155;
+    --accent: #6366f1;
+    --accent-hover: #4f46e5;
+    --accent-bg: #eef2ff;
+    --success: #10b981;
+    --success-dark: #059669;
+    --success-bg: #ecfdf5;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.06);
+    --shadow-lg: 0 12px 32px rgba(0,0,0,0.08);
+    --radius: 10px;
+    --radius-lg: 16px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ===== HEADER ===== */
+  header {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    gap: 24px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+  .brand-mark {
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(99,102,241,0.25);
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+  }
+  .brand-name {
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: -0.01em;
+  }
+  .brand-sub {
+    font-size: 12px;
+    color: var(--ink-faint);
+    font-weight: 500;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    align-items: center;
+  }
+  nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s;
+    position: relative;
+  }
+  nav a:hover { color: var(--accent); }
+  nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.25s;
+    border-radius: 2px;
+  }
+  nav a:hover::after { width: 100%; }
+
+  .nav-cta {
+    padding: 10px 20px;
+    background: var(--accent);
+    color: white !important;
+    border-radius: 8px;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s !important;
+    box-shadow: 0 2px 8px rgba(99,102,241,0.25);
+  }
+  .nav-cta:hover {
+    background: var(--accent-hover) !important;
+    transform: translateY(-1px);
+  }
+  .nav-cta::after { display: none !important; }
+
+  .menu-toggle {
+    display: none;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--primary);
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    transition: all 0.2s;
+    flex-shrink: 0;
+  }
+  .menu-toggle:hover {
+    background: var(--bg);
+    border-color: var(--accent);
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    padding: 80px 0 100px;
+    background: linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(99,102,241,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-content { max-width: 600px; }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--success-bg);
+    color: var(--success-dark);
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 28px;
+    border: 1px solid rgba(16,185,129,0.2);
+  }
+  .hero-badge::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background: var(--success);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+  .hero h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    margin-bottom: 24px;
+    color: var(--primary);
+    line-height: 1.15;
+  }
+  .hero h1 span {
+    background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-lead {
+    font-size: 18px;
+    color: var(--ink-soft);
+    margin-bottom: 36px;
+    line-height: 1.7;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding-top: 36px;
+    border-top: 1px solid var(--border);
+  }
+  .stat-value {
+    font-family: 'Manrope', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .stat-label {
+    font-size: 13px;
+    color: var(--ink-faint);
+    font-weight: 500;
+  }
+
+  .hero-photo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+  }
+  .photo-circle {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid white;
+    box-shadow: 0 20px 60px rgba(99,102,241,0.15), 0 0 0 1px var(--border);
+    margin-bottom: 24px;
+    background: var(--bg-alt);
+  }
+  .photo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .photo-name {
+    font-family: 'Manrope', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .photo-role {
+    font-size: 15px;
+    color: var(--ink-faint);
+    font-weight: 500;
+  }
+
+  /* ===== BUTTONS ===== */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 26px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.25s;
+    font-family: 'Manrope', sans-serif;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: white;
+    box-shadow: 0 4px 12px rgba(99,102,241,0.25);
+  }
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(99,102,241,0.35);
+  }
+  .btn-secondary {
+    background: var(--surface);
+    color: var(--primary);
+    border: 2px solid var(--border);
+  }
+  .btn-secondary:hover {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    color: var(--accent);
+  }
+
+  /* ===== SECTIONS ===== */
+  section {
+    padding: 100px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-header {
+    margin-bottom: 56px;
+    max-width: 700px;
+  }
+  .section-eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .section-title {
+    font-size: clamp(32px, 4vw, 42px);
+    margin-bottom: 18px;
+  }
+  .section-intro {
+    font-size: 17px;
+    color: var(--ink-soft);
+    line-height: 1.75;
+  }
+
+  /* ===== ABOUT ===== */
+  .about-text p {
+    margin-bottom: 20px;
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .mission-box {
+    background: linear-gradient(135deg, var(--accent-bg), #f5f3ff);
+    border: 1px solid rgba(99,102,241,0.15);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    margin-top: 28px;
+  }
+  .mission-box h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: var(--accent);
+  }
+  .mission-box p {
+    color: var(--ink-soft);
+    line-height: 1.75;
+    margin: 0;
+  }
+  .quote-box {
+    background: var(--surface);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 24px 28px;
+    margin-top: 32px;
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 1.7;
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* ===== PRACTICE ===== */
+  .practice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .practice-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    transition: all 0.3s;
+  }
+  .practice-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+  .practice-icon {
+    width: 48px;
+    height: 48px;
+    background: var(--accent-bg);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .practice-card h3 {
+    font-size: 19px;
+    margin-bottom: 14px;
+  }
+  .practice-list { list-style: none; }
+  .practice-list li {
+    padding: 6px 0;
+    color: var(--ink-soft);
+    font-size: 14.5px;
+    position: relative;
+    padding-left: 20px;
+  }
+  .practice-list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  /* ===== DOCUMENTS ===== */
+  .documents-section { background: var(--surface); }
+  .documents-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .document-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    cursor: zoom-in;
+    transition: all 0.3s;
+    box-shadow: var(--shadow-sm);
+  }
+  .document-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent);
+  }
+  .document-thumb {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+    background: var(--bg-alt);
+    transition: transform 0.4s;
+  }
+  .document-card:hover .document-thumb {
+    transform: scale(1.03);
+  }
+  .document-thumb-wrap {
+    overflow: hidden;
+    position: relative;
+  }
+  .document-zoom {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    box-shadow: var(--shadow-md);
+    opacity: 0;
+    transition: opacity 0.25s;
+  }
+  .document-card:hover .document-zoom { opacity: 1; }
+  .document-info {
+    padding: 20px 24px;
+  }
+  .document-info h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+  }
+  .document-info p {
+    font-size: 13.5px;
+    color: var(--ink-faint);
+    margin: 0;
+  }
+  .document-view-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  /* ===== LIGHTBOX ===== */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 12, 20, 0.94);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+  }
+  .lightbox.open {
+    opacity: 1;
+    visibility: visible;
+  }
+  .lightbox img {
+    max-width: min(94vw, 980px);
+    max-height: 82vh;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+    background: white;
+    transform: scale(0.95);
+    transition: transform 0.3s;
+  }
+  .lightbox.open img { transform: scale(1); }
+  .lightbox-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    transition: all 0.25s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+  }
+  .lightbox-close:hover {
+    background: #ef4444;
+    border-color: #ef4444;
+    transform: rotate(90deg);
+  }
+  .lightbox-caption {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 9px 20px;
+    border-radius: 100px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    white-space: nowrap;
+    max-width: 90vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* ===== PRICE ===== */
+  .price-intro {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 28px;
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.75;
+  }
+  .price-intro strong {
+    color: var(--primary);
+    font-weight: 700;
+  }
+  .price-table {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    margin-bottom: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+  .price-section-header {
+    padding: 22px 28px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+    transition: background 0.2s;
+  }
+  .price-section-header:hover { background: var(--bg); }
+  .price-section-header h3 {
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .price-section-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 14px;
+    padding: 4px 10px;
+    background: var(--accent-bg);
+    border-radius: 6px;
+  }
+  .price-section-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .price-toggle {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--primary);
+    font-size: 18px;
+    transition: all 0.25s;
+    font-weight: 300;
+    flex-shrink: 0;
+  }
+  .price-table.open .price-toggle {
+    transform: rotate(45deg);
+    background: var(--accent);
+    color: white;
+  }
+  .price-section-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    border-top: 1px solid transparent;
+  }
+  .price-table.open .price-section-body {
+    max-height: 2000px;
+    border-top-color: var(--border);
+  }
+  .price-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 18px 28px;
+    border-bottom: 1px solid var(--border);
+    gap: 24px;
+    transition: background 0.15s;
+  }
+  .price-row:last-child { border-bottom: none; }
+  .price-row:hover { background: var(--bg); }
+  .price-row-name {
+    font-size: 15px;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .price-row-sub {
+    display: block;
+    font-size: 13px;
+    color: var(--ink-faint);
+    font-weight: 400;
+    margin-top: 4px;
+  }
+  .price-row-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--success-dark);
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    background: var(--success-bg);
+    border: 2px solid rgba(16,185,129,0.2);
+    padding: 10px 16px;
+    border-radius: 8px;
+    min-width: 140px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .price-row-value small {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--success-dark);
+    margin-right: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .price-summary {
+    margin-top: 24px;
+    padding: 24px 28px;
+    background: linear-gradient(135deg, var(--success-bg), #f0fdf4);
+    border: 2px solid rgba(16,185,129,0.2);
+    border-radius: var(--radius);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    color: var(--success-dark);
+    line-height: 1.8;
+  }
+  .price-summary strong {
+    color: var(--primary);
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  .price-note {
+    margin-top: 20px;
+    padding: 20px 24px;
+    background: var(--bg);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.75;
+  }
+  .price-note cite {
+    display: block;
+    margin-top: 8px;
+    font-style: normal;
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 13px;
+  }
+
+  /* ===== ACADEMY ===== */
+  .academy-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+  }
+  .academy-card h3 {
+    font-size: 22px;
+    margin-bottom: 18px;
+  }
+  .academy-card p {
+    color: var(--ink-soft);
+    margin-bottom: 16px;
+    line-height: 1.8;
+    font-size: 15.5px;
+  }
+  .academy-stages {
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .stage {
+    padding: 24px;
+    background: var(--bg);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    transition: all 0.25s;
+  }
+  .stage:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .stage-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  .stage-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .stage-desc {
+    font-size: 13px;
+    color: var(--ink-faint);
+    line-height: 1.5;
+  }
+
+  /* ===== FORM ===== */
+  .form-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+  }
+  .form-section-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-faint);
+    margin: 32px 0 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--border);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .form-section-title:first-child { margin-top: 0; }
+  .form-group { margin-bottom: 20px; }
+  .form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .form-group label .req { color: #ef4444; }
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background: var(--bg);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    color: var(--ink);
+    font-size: 15px;
+    font-family: 'Manrope', sans-serif;
+    transition: all 0.2s;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: var(--surface);
+    box-shadow: 0 0 0 4px rgba(99,102,241,0.1);
+  }
+  .form-group textarea {
+    resize: vertical;
+    min-height: 90px;
+    line-height: 1.6;
+  }
+  .radio-group {
+    display: flex;
+    gap: 16px;
+    margin-top: 6px;
+  }
+  .radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--ink-soft);
+    margin-bottom: 0;
+    padding: 10px 20px;
+    background: var(--bg);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    transition: all 0.2s;
+  }
+  .radio-group label:hover { border-color: var(--accent); }
+  .radio-group label:has(input:checked) {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    color: var(--accent);
+  }
+  .radio-group input[type="radio"] {
+    width: auto;
+    accent-color: var(--accent);
+  }
+  .preview-wrap {
+    margin-top: 36px;
+    padding-top: 32px;
+    border-top: 2px solid var(--border);
+  }
+  .preview-label {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 14px;
+    font-weight: 700;
+  }
+  .preview-box {
+    background: var(--bg);
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    max-height: 560px;
+    overflow-y: auto;
+    color: var(--ink);
+  }
+  .preview-box strong {
+    color: var(--primary);
+    font-weight: 700;
+  }
+  .preview-box em {
+    color: var(--ink-faint);
+    font-size: 13px;
+  }
+  .form-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--primary);
+    color: #cbd5e1;
+    padding: 64px 0 32px;
+    border: none;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 56px;
+    margin-bottom: 48px;
+  }
+  .footer-brand .brand-name {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .footer-brand .brand-sub {
+    color: #94a3b8;
+    margin-bottom: 18px;
+    display: block;
+  }
+  .footer-brand p {
+    font-size: 14px;
+    opacity: 0.8;
+    line-height: 1.75;
+    max-width: 400px;
+  }
+  .footer-col h4 {
+    color: white;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li {
+    margin-bottom: 12px;
+    font-size: 14px;
+    opacity: 0.85;
+  }
+  .footer-col a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+  .footer-col a:hover { opacity: 1; color: white; }
+  .footer-bottom {
+    padding-top: 28px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 13px;
+    opacity: 0.75;
+  }
+
+  /* ===== TOAST ===== */
+  .toast {
+    position: fixed;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--primary);
+    color: white;
+    padding: 16px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    opacity: 0;
+    transition: all 0.35s;
+    z-index: 10001;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .toast::before {
+    content: '✓';
+    color: var(--success);
+    font-weight: 700;
+    font-size: 18px;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .hero-grid {
+      grid-template-columns: 1fr;
+      gap: 60px;
+      text-align: center;
+    }
+    .hero-content { max-width: 100%; order: 2; }
+    .hero-photo { order: 1; }
+    .hero-badge { margin: 0 auto 28px; }
+    .hero-actions { justify-content: center; }
+    .academy-stages { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+
+  @media (max-width: 768px) {
+    .menu-toggle { display: block; }
+    nav ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      flex-direction: column;
+      padding: 24px;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      align-items: stretch;
+    }
+    nav ul.open { display: flex; }
+    .nav-cta { text-align: center; }
+    nav a::after { display: none; }
+
+    section { padding: 64px 0; }
+    .hero { padding: 56px 0 72px; }
+    .photo-circle { width: 240px; height: 240px; }
+    .photo-name { font-size: 20px; }
+    .photo-role { font-size: 14px; }
+    .hero h1 { font-size: 32px; }
+    .hero-lead { font-size: 16px; }
+    .hero-stats { gap: 20px; padding-top: 28px; }
+    .stat-value { font-size: 26px; }
+    .stat-label { font-size: 12px; }
+    .form-wrap, .academy-card { padding: 28px; }
+    .price-section-header, .price-row { padding: 16px 20px; }
+    .section-title { font-size: 28px; }
+    .section-intro { font-size: 15px; }
+    .documents-grid { grid-template-columns: 1fr; gap: 20px; }
+  }
+
+  @media (max-width: 520px) {
+    .container { padding: 0 18px; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .btn { justify-content: center; }
+    .practice-grid { grid-template-columns: 1fr; }
+    .practice-card { padding: 24px; }
+    .academy-stages { grid-template-columns: 1fr; gap: 16px; }
+    .stage { padding: 20px; }
+    .stage-num { font-size: 24px; }
+    .form-actions { flex-direction: column; }
+    .form-actions .btn { justify-content: center; }
+    .footer-bottom { justify-content: center; text-align: center; }
+    .price-row {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 16px 20px;
+    }
+    .price-row-value {
+      min-width: 0;
+      width: 100%;
+      text-align: center;
+      font-size: 17px;
+      padding: 10px 14px;
+    }
+    .price-section-header h3 { font-size: 16px; }
+    .price-section-num { font-size: 11px; padding: 3px 8px; }
+    .price-summary { padding: 20px; font-size: 13px; }
+    .radio-group { flex-direction: column; gap: 12px; }
+    .radio-group label { justify-content: center; }
+    .preview-box { padding: 20px; font-size: 13px; }
+    .mission-box { padding: 24px; }
+    .quote-box { padding: 20px; font-size: 15px; }
+    .lightbox { padding: 12px; }
+    .lightbox-close { top: 12px; right: 12px; width: 44px; height: 44px; }
+    .lightbox-caption { font-size: 12px; padding: 8px 16px; bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="#" class="brand">
+      <div class="brand-mark">Б</div>
+      <div class="brand-text">
+        <span class="brand-name">БЕЛЛУЧЧІ</span>
+        <span class="brand-sub">Адвокатське Бюро</span>
+      </div>
+    </a>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="#about">Про бюро</a></li>
+        <li><a href="#practice">Напрямки</a></li>
+        <li><a href="#documents">Документи</a></li>
+        <li><a href="#price">Тарифи</a></li>
+        <li><a href="#academy">Академія</a></li>
+        <li><a href="#apply" class="nav-cta">Подати заяву</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle">☰ Меню</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-photo">
+        <div class="photo-circle">
+          <!-- ВАШЕ ФОТО: збережіть файл як charli.png поруч із index.html -->
+          <img src="charli.png" alt="Charli Bellucci">
+        </div>
+        <div class="photo-name">Charli Bellucci</div>
+        <div class="photo-role">Головний Адвокат · Засновниця Адвокатського Бюро</div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">Прийом заяв відкрито</div>
+        <h1>Професійний захист ваших <span>прав та інтересів</span></h1>
+        <p class="hero-lead">Адвокатське Бюро «Беллуччі» — професійне об'єднання адвокатів, створене з метою надання якісної правової допомоги, представництва інтересів клієнтів та підготовки нового покоління висококваліфікованих адвокатів.</p>
+        <div class="hero-actions">
+          <a href="#apply" class="btn btn-primary">Подати заяву на вступ →</a>
+          <a href="#price" class="btn btn-secondary">Переглянути ціни</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-value">5</div>
+            <div class="stat-label">Напрямків діяльності</div>
+          </div>
+          <div>
+            <div class="stat-value">до 7 діб</div>
+            <div class="stat-label">Розгляд заяв</div>
+          </div>
+          <div>
+            <div class="stat-value">3 ранг</div>
+            <div class="stat-label">Вступ в академію</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Про бюро</div>
+      <h2 class="section-title">Незалежність. Конфіденційність. Результат.</h2>
+    </div>
+
+    <div class="about-text">
+      <p>Адвокатське Бюро «Беллуччі» — професійне об'єднання адвокатів, створене з метою надання якісної правової допомоги, представництва інтересів клієнтів та підготовки нового покоління висококваліфікованих адвокатів.</p>
+      <p>Ми поєднуємо професійну юридичну практику, високі етичні стандарти та системне навчання, забезпечуючи якісний правовий супровід і розвиток кожного члена команди.</p>
+    </div>
+
+    <div class="mission-box">
+      <h3>🎯 Наша місія</h3>
+      <p>Забезпечувати якісний правовий захист, сприяти утвердженню верховенства права та формувати спільноту професійних, відповідальних і компетентних адвокатів.</p>
+    </div>
+
+    <div class="quote-box">
+      "Право — це не лише норми закону, а й мистецтво їх справедливого застосування."
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE -->
+<section id="practice">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">⚖️ Напрямки діяльності</div>
+      <h2 class="section-title">Сфери правової допомоги</h2>
+      <p class="section-intro">Бюро працює у п'яти основних напрямах — від судового захисту до підготовки нового покоління адвокатів.</p>
+    </div>
+
+    <div class="practice-grid">
+      <div class="practice-card">
+        <div class="practice-icon">🛡️</div>
+        <h3>Судовий захист</h3>
+        <ul class="practice-list">
+          <li>Кримінальні справи</li>
+          <li>Цивільні справи</li>
+          <li>Адміністративні справи</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="practice-icon">📑</div>
+        <h3>Юридичні документи</h3>
+        <ul class="practice-list">
+          <li>Позовні заяви</li>
+          <li>Клопотання</li>
+          <li>Скарги</li>
+          <li>Апеляції</li>
+          <li>Договори та контракти</li>
+          <li>Інші процесуальні документи</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="practice-icon">💬</div>
+        <h3>Правові консультації</h3>
+        <ul class="practice-list">
+          <li>Усні консультації</li>
+          <li>Письмові правові висновки</li>
+          <li>Аналіз правових ситуацій</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="practice-icon">🎓</div>
+        <h3>Навчання адвокатів</h3>
+        <ul class="practice-list">
+          <li>Підготовка стажерів</li>
+          <li>Практичне навчання</li>
+          <li>Менторська підтримка</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="practice-icon">🏛️</div>
+        <h3>Представництво інтересів</h3>
+        <ul class="practice-list">
+          <li>Державні органи</li>
+          <li>Органи місцевого самоврядування</li>
+          <li>Інші установи та організації</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTS -->
+<section id="documents" class="documents-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">📄 Офіційні документи</div>
+      <h2 class="section-title">Документи бюро</h2>
+      <p class="section-intro">Офіційні документи, що підтверджують статус та повноваження. Натисніть на документ, щоб відкрити його на весь екран.</p>
+    </div>
+
+    <div class="documents-grid">
+      <div class="document-card" onclick="openLightbox('doc-ukaz.png', 'Заява Президента про призначення на посаду Головного Адвоката')">
+        <div class="document-thumb-wrap">
+          <!-- ФОТО 1: збережіть як doc-ukaz.png поруч із index.html -->
+          <img src="doc-ukaz.png" alt="Заява Президента про призначення на посаду Головного Адвоката" class="document-thumb" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23eef0f2%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%2２middle%２ fill=%2２%238b92a5%２ font-family=%２２sans-serif%２ font-size=%２16%２%3Edoc-ukaz.png%3C/text%3E%3C/svg%3E'">
+          <div class="document-zoom">🔍</div>
+        </div>
+        <div class="document-info">
+          <h3>Призначення Головного Адвоката</h3>
+          <p>Заява Президента про призначення на посаду</p>
+          <span class="document-view-hint">🔍 Натисніть для перегляду</span>
+        </div>
+      </div>
+
+      <div class="document-card" onclick="openLightbox('doc-order.png', 'Ордер на здійснення адвокатської діяльності')">
+        <div class="document-thumb-wrap">
+          <!-- ФОТО 2: збережіть як doc-order.png поруч із index.html -->
+          <img src="doc-order.png" alt="Ордер на здійснення адвокатської діяльності" class="document-thumb" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23eef0f2%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%238b92a5%22 font-family=%2２sans-serif%２ font-size=%２16%２%3Edoc-order.png%3C/text%3E%3C/svg%3E'">
+          <div class="document-zoom">🔍</div>
+        </div>
+        <div class="document-info">
+          <h3>Ордер на адвокатську діяльність</h3>
+          <p>Офіційне право на здійснення адвокатської діяльності</p>
+          <span class="document-view-hint">🔍 Натисніть для перегляду</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Закрити">✕</button>
+  <img src="" alt="Документ" id="lightboxImg">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<!-- PRICE -->
+<section id="price">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Тарифи</div>
+      <h2 class="section-title">Прайс-лист бюро</h2>
+      <p class="section-intro">Вартість послуг визначена відповідно до складності справи та нормативної бази адвокатської діяльності.</p>
+    </div>
+
+    <div class="price-intro">
+      <strong>Положення про ціноутворення.</strong> Усі тарифи Адвокатського Бюро «Беллуччі» затверджені засновницею та підлягають індивідуальному перегляду відповідно до складності справи, обсягу робіт та кількості залучених адвокатів.
+    </div>
+
+    <div class="price-table open">
+      <div class="price-section-header">
+        <div class="price-section-title-wrap">
+          <span class="price-section-num">I</span>
+          <h3>Усні консультації</h3>
+        </div>
+        <span class="price-toggle">+</span>
+      </div>
+      <div class="price-section-body">
+        <div class="price-row">
+          <div class="price-row-name">Усна консультація<span class="price-row-sub">тривалість до 10 хвилин</span></div>
+          <div class="price-row-value">16 000 ₴</div>
+        </div>
+        <div class="price-row">
+          <div class="price-row-name">Консультація з аналізом статті<span class="price-row-sub">КУпАП / Кримінальний кодекс України</span></div>
+          <div class="price-row-value">24 000 ₴</div>
+        </div>
+        <div class="price-row">
+          <div class="price-row-name">Термінова консультація<span class="price-row-sub">виїзд адвоката протягом 15 хвилин</span></div>
+          <div class="price-row-value">44 000 ₴</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="price-table">
+      <div class="price-section-header">
+        <div class="price-section-title-wrap">
+          <span class="price-section-num">II</span>
+          <h3>Письмова правова допомога</h3>
+        </div>
+        <span class="price-toggle">+</span>
+      </div>
+      <div class="price-section-body">
+        <div class="price-row"><div class="price-row-name">Складення заяви / скарги</div><div class="price-row-value">30 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Складення процесуального клопотання</div><div class="price-row-value">36 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Правовий висновок<span class="price-row-sub">із посиланням на статті законодавства</span></div><div class="price-row-value">60 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Договір про надання правової допомоги</div><div class="price-row-value">24 000 ₴</div></div>
+      </div>
+    </div>
+
+    <div class="price-table">
+      <div class="price-section-header">
+        <div class="price-section-title-wrap">
+          <span class="price-section-num">III</span>
+          <h3>Захист у кримінальному провадженні</h3>
+        </div>
+        <span class="price-toggle">+</span>
+      </div>
+      <div class="price-section-body">
+        <div class="price-row"><div class="price-row-name">Присутність на допиті / затриманні</div><div class="price-row-value">70 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Захист під час обшуку</div><div class="price-row-value">60 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Ознайомлення з матеріалами справи</div><div class="price-row-value">44 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Повний супровід досудового розслідування</div><div class="price-row-value"><small>від</small>150 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Представництво в суді</div><div class="price-row-value"><small>від</small>180 000 ₴</div></div>
+      </div>
+    </div>
+
+    <div class="price-table">
+      <div class="price-section-header">
+        <div class="price-section-title-wrap">
+          <span class="price-section-num">IV</span>
+          <h3>Адміністративні справи (КУпАП)</h3>
+        </div>
+        <span class="price-toggle">+</span>
+      </div>
+      <div class="price-section-body">
+        <div class="price-row"><div class="price-row-name">Оскарження протоколу / штрафу</div><div class="price-row-value">44 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Захист при адміністративному арешті</div><div class="price-row-value">60 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Представництво у справах службової дисципліни</div><div class="price-row-value">52 000 ₴</div></div>
+      </div>
+    </div>
+
+    <div class="price-table">
+      <div class="price-section-header">
+        <div class="price-section-title-wrap">
+          <span class="price-section-num">V</span>
+          <h3>Абонентське обслуговування</h3>
+        </div>
+        <span class="price-toggle">+</span>
+      </div>
+      <div class="price-section-body">
+        <div class="price-row"><div class="price-row-name">Базовий пакет<span class="price-row-sub">до 3 консультацій на тиждень</span></div><div class="price-row-value">90 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Розширений пакет<span class="price-row-sub">+ 1 представництво у справі</span></div><div class="price-row-value">180 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">VIP-супровід<span class="price-row-sub">повний цикл, пріоритетне обслуговування</span></div><div class="price-row-value">360 000 ₴</div></div>
+      </div>
+    </div>
+
+    <div class="price-table">
+      <div class="price-section-header">
+        <div class="price-section-title-wrap">
+          <span class="price-section-num">VI</span>
+          <h3>Додаткові послуги</h3>
+        </div>
+        <span class="price-toggle">+</span>
+      </div>
+      <div class="price-section-body">
+        <div class="price-row"><div class="price-row-name">Виїзд у службову / охоронювану зону</div><div class="price-row-value">30 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Гап-аналіз законодавства</div><div class="price-row-value">76 000 ₴</div></div>
+        <div class="price-row"><div class="price-row-name">Законодавча пропозиція до ВРУ</div><div class="price-row-value"><small>від</small>120 000 ₴</div></div>
+      </div>
+    </div>
+
+    <div class="price-summary">
+      <strong>Діапазон вартості послуг</strong>
+      Консультації — від 16 000 ₴ · Документи — від 24 000 ₴<br>
+      Кримінальний захист — від 44 000 ₴ · Абонемент — до 360 000 ₴
+    </div>
+
+    <div class="price-note">
+      Ціни підлягають перегляду відповідно до складності справи та кількості залучених адвокатів.
+      <cite>— Стаття 14.4 Закону України «Про адвокатуру та адвокатську діяльність»</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMY -->
+<section id="academy">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Кваліфікаційна підготовка</div>
+      <h2 class="section-title">Академія державної адвокатури ім. Назарія Грінцевича</h2>
+      <p class="section-intro">Програма підготовки та допуску до складення кваліфікаційного іспиту з правом вступу одразу на третій ранг адвокатури.</p>
+    </div>
+
+    <div class="academy-card">
+      <h3>Процедура допуску</h3>
+      <p>Заява про допуск до складення кваліфікаційного іспиту подається відповідно до статті 8 Закону України «Про адвокатуру та адвокатську діяльність». Строк розгляду заяви — до 7 діб з дня надходження (ч. 3 ст. 8). Рішення повідомляється заявнику письмово.</p>
+      <p>Адвокатська діяльність ґрунтується на принципах верховенства права, законності, незалежності, конфіденційності та уникнення конфлікту інтересів (ст. 4). Заявник підтверджує ознайомлення з вимогами статті 6 та відсутність підстав, що перешкоджають здійсненню адвокатської діяльності.</p>
+
+      <div class="academy-stages">
+        <div class="stage">
+          <div class="stage-num">01</div>
+          <div class="stage-title">Подання заяви</div>
+        </div>
+        <div class="stage">
+          <div class="stage-num">02</div>
+          <div class="stage-title">Кваліфікаційний іспит</div>
+        </div>
+        <div class="stage">
+          <div class="stage-num">03</div>
+          <div class="stage-title">Стажування</div>
+        </div>
+        <div class="stage">
+          <div class="stage-num">04</div>
+          <div class="stage-title">Присяга адвоката</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATION -->
+<section id="apply">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Реєстрація заяви</div>
+      <h2 class="section-title">Заява про допуск до складення кваліфікаційного іспиту</h2>
+      <p class="section-intro">Заповніть форму нижче. Після заповнення заяву буде автоматично сформовано згідно з вимогами статті 8 ЗУ «Про адвокатуру та адвокатську діяльність». Скопіюйте текст та надішліть до офіційного каналу прийому заяв.</p>
+    </div>
+
+    <div class="form-wrap">
+      <div class="form-section-title">Відомості про заявника</div>
+
+      <div class="form-group">
+        <label for="nickname">Nick_Name заявника <span class="req">*</span></label>
+        <input type="text" id="nickname" placeholder="Введіть ваш нікнейм">
+      </div>
+
+      <div class="form-group">
+        <label for="age">Вік заявника (реальний) <span class="req">*</span></label>
+        <input type="number" id="age" min="14" max="99" placeholder="Наприклад: 21">
+      </div>
+
+      <div class="form-group">
+        <label for="experience">Досвід роботи в державних структурах</label>
+        <textarea id="experience" placeholder="Опишіть ваш досвід або зазначте «Не маю»"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="motivation">Мотивація вступу до академії адвокатури <span class="req">*</span></label>
+        <textarea id="motivation" placeholder="Викладіть причини та мету звернення"></textarea>
+      </div>
+
+      <div class="form-section-title">Декларації заявника</div>
+
+      <div class="form-group">
+        <label>Чи готові вивчати законодавство та юридичну систему проєкту?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q5" value="Так" checked> Так</label>
+          <label><input type="radio" name="q5" value="Ні"> Ні</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Чи готові дотримуватись присяги адвоката?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="q6" value="Так" checked> Так</label>
+          <label><input type="radio" name="q6" value="Ні"> Ні</label>
+        </div>
+      </div>
+
+      <div class="preview-wrap">
+        <div class="preview-label">Попередній перегляд заяви</div>
+        <div class="preview-box" id="preview">Заповніть форму вище, щоб переглянути сформовану заяву.</div>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn btn-primary" onclick="copyApplication(event)">Скопіювати текст заяви</button>
+        <a href="https://canary.discord.com/channels/1388805240287006851/1520370721421791232" target="_blank" rel="noopener" class="btn btn-secondary" onclick="copyApplication(event)">Перейти до каналу прийому заяв →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Адвокатське Бюро «Беллуччі»</span>
+        <span class="brand-sub">Засновник — Charli Bellucci</span>
+        <p>Професійне об'єднання адвокатів, створене з метою надання якісної правової допомоги, представництва інтересів клієнтів та підготовки нового покоління висококваліфікованих адвокатів.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Бюро</h4>
+        <ul>
+          <li><a href="#about">Про Адвокатське Бюро</a></li>
+          <li><a href="#practice">Напрямки діяльності адвокатури</a></li>
+          <li><a href="#documents">Офіційні Документи</a></li>
+          <li><a href="#price">Ціни на послуги</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Заявникам</h4>
+        <ul>
+          <li><a href="#academy">Академія Адвокатури</a></li>
+          <li><a href="#apply">Подати заяву на вступ</a></li>
+          <li><a href="https://canary.discord.com/channels/1388805240287006851/1520370721421791232" target="_blank" rel="noopener">Канал прийому заяв на вступ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Адвокатське Бюро «Беллуччі» · Усі права захищені</span>
+      <span>Затверджено засновницею — Charli Bellucci</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Заяву скопійовано до буферу обміну</div>
+
+<script>
+  // ===== MOBILE MENU =====
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navMenu = document.getElementById('navMenu');
+  menuToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+  navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navMenu.classList.remove('open')));
+
+  // ===== PRICE ACCORDION =====
+  document.querySelectorAll('.price-section-header').forEach(header => {
+    header.addEventListener('click', () => header.parentElement.classList.toggle('open'));
+  });
+
+  // ===== LIGHTBOX (перегляд документів на весь екран) =====
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+
+  function openLightbox(src, caption) {
+    lightboxImg.src = src;
+    lightboxCaption.textContent = caption;
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden'; // блокуємо прокрутку
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  // Закриття при кліку по темному фону
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  // Закриття клавішею Escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+  });
+
+  // ===== FORM PREVIEW =====
+  const preview = document.getElementById('preview');
+  function getRadio(name) {
+    const el = document.querySelector(`[name="${name}"]:checked`);
+    return el ? el.value : '—';
+  }
+  function todayStr() {
+    const d = new Date();
+    return `${String(d.getDate()).padStart(2,'0')}.${String(d.getMonth()+1).padStart(2,'0')}.${d.getFullYear()}`;
+  }
+  function updatePreview() {
+    const nick = document.getElementById('nickname').value || '[Nick_Name]';
+    const age = document.getElementById('age').value || '[вік]';
+    const exp = document.getElementById('experience').value || '[не зазначено]';
+    const mot = document.getElementById('motivation').value || '[не зазначено]';
+    const q5 = getRadio('q5');
+    const q6 = getRadio('q6');
+    preview.innerHTML =
+`<strong># ЗАЯВА ПРО ДОПУСК ДО СКЛАДЕННЯ КВАЛІФІКАЦІЙНОГО ІСПИТУ</strong>
+
+Академія державної адвокатури ім. Назарія Грінцевича
+Вступ одразу на 3 ранг
+(подається відповідно до ст. 8 Закону України «Про адвокатуру та адвокатську діяльність»)
+
+<strong>[ ФОРМА ПОДАЧІ ЗАЯВИ ]</strong>
+
+1. Nick_Name заявника: <strong>${nick}</strong>
+2. Вік заявника (реальний): <strong>${age}</strong>
+3. Досвід роботи в державних структурах:
+   <strong>${exp}</strong>
+4. Мотивація вступу до академії адвокатури:
+   <strong>${mot}</strong>
+5. Готовність вивчати законодавство та юридичну систему проєкту:
+   [ <strong>${q5}</strong> ]
+6. Готовність дотримуватись присяги адвоката:
+   [ <strong>${q6}</strong> ]
+
+<strong>[ ТЕКСТ ЗАЯВИ ]</strong>
+
+Я, <strong>${nick}</strong>, відповідно до статті 8 Закону України «Про адвокатуру та адвокатську діяльність», звертаюсь із заявою про допуск до складення кваліфікаційного іспиту при Адвокатському Бюро «Беллуччі».
+
+Підтверджую, що ознайомлений(-а) з вимогами статті 6 цього Закону та не належу до осіб, яким заборонено здійснювати адвокатську діяльність.
+
+Усвідомлюю, що адвокатська діяльність ґрунтується на принципах верховенства права, законності, незалежності, конфіденційності та уникнення конфлікту інтересів (ст. 4 Закону), і зобов'язуюсь неухильно їх дотримуватись.
+
+У разі допуску зобов'язуюсь: успішно скласти кваліфікаційний іспит (ст. 9), пройти стажування під керівництвом адвоката (ст. 10) та скласти присягу адвоката України (ст. 11).
+
+Дата: <strong>${todayStr()}</strong>
+Підпис: <strong>${nick}</strong>
+
+<em>Строк розгляду заяви — до 7 діб з дня надходження
+(ч. 3 ст. 8 ЗУ «Про адвокатуру та адвокатську діяльність»).
+Рішення повідомляється заявнику письмово.</em>`;
+  }
+  ['nickname','age','experience','motivation'].forEach(id => {
+    document.getElementById(id).addEventListener('input', updatePreview);
+  });
+  document.querySelectorAll('input[type="radio"]').forEach(r => r.addEventListener('change', updatePreview));
+  updatePreview();
+
+  function getPlain() {
+    const nick = document.getElementById('nickname').value || '[Nick_Name]';
+    const age = document.getElementById('age').value || '[вік]';
+    const exp = document.getElementById('experience').value || '[не зазначено]';
+    const mot = document.getElementById('motivation').value || '[не зазначено]';
+    const q5 = getRadio('q5');
+    const q6 = getRadio('q6');
+    return `# ЗАЯВА ПРО ДОПУСК ДО СКЛАДЕННЯ КВАЛІФІКАЦІЙНОГО ІСПИТУ
+
+> Академія державної адвокатури ім. Назарія Грінцевича
+> Вступ одразу на 3 ранг
+> (подається відповідно до ст. 8 Закону України «Про адвокатуру та адвокатську діяльність»)
+
+## [ ФОРМА ПОДАЧІ ЗАЯВИ ]
+
+1. Nick_Name заявника: **${nick}**
+2. Вік заявника (реальний): **${age}**
+3. Досвід роботи в державних структурах:
+   **${exp}**
+4. Мотивація вступу до академії адвокатури:
+   **${mot}**
+5. Готовність вивчати законодавство та юридичну систему проєкту:
+   [ **${q5}** ]
+6. Готовність дотримуватись присяги адвоката та статуту бюро:
+   [ **${q6}** ]
+
+## [ ТЕКСТ ЗАЯВИ ]
+
+Я, **${nick}**, відповідно до статті 8 Закону України «Про адвокатуру та адвокатську діяльність», звертаюсь із заявою про допуск до складення кваліфікаційного іспиту при Адвокатському Бюро «Беллуччі».
+
+Підтверджую, що ознайомлений(-а) з вимогами статті 6 цього Закону та не належу до осіб, яким заборонено здійснювати адвокатську діяльність.
+
+Усвідомлюю, що адвокатська діяльність ґрунтується на принципах верховенства права, законності, незалежності, конфіденційності та уникнення конфлікту інтересів (ст. 4 Закону), і зобов'язуюсь неухильно їх дотримуватись.
+
+У разі допуску зобов'язуюсь: успішно скласти кваліфікаційний іспит (ст. 9), пройти стажування під керівництвом адвоката (ст. 10) та скласти присягу адвоката України (ст. 11).
+
+Дата: **${todayStr()}**
+Підпис: **${nick}**
+
+> Строк розгляду заяви — до 7 діб з дня надходження
+> (ч. 3 ст. 8 ЗУ «Про адвокатуру та адвокатську діяльність»).
+> Рішення повідомляється заявнику письмово.`;
+  }
+
+  function copyApplication(e) {
+    const text = getPlain();
+    const toast = document.getElementById('toast');
+    const show = () => {
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(show).catch(() => { fallback(text); show(); });
+    } else { fallback(text); show(); }
+  }
+  function fallback(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+</script>
+
+</body>
+</html>
