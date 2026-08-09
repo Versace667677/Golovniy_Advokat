@@ -1,29 +1,274 @@
+PROPRIETARY SOFTWARE LICENSE
+ALL RIGHTS RESERVED
+
 Copyright (c) 2026 [Charli Bellucci // Versace667677]
+
+1. OWNERSHIP
+
+All source code, object code, scripts, files, libraries, modules,
+components, algorithms, functions, configurations, documentation,
+designs, graphics, interfaces, databases, assets, and other materials
+contained in this repository ("Software") are the exclusive intellectual
+property of [YOUR NAME / NICKNAME], unless explicitly stated otherwise.
+
+The publication of the Software on GitHub does not constitute a transfer
+of ownership, copyright, license, or any other intellectual property right.
+
+All rights not expressly granted in this license are strictly reserved
+by the copyright holder.
+
+2. NO LICENSE GRANTED
+
+Except for the limited right to view the publicly available repository
+through GitHub, no rights or permissions are granted to any person or
+organization.
+
+In particular, publication of this repository does NOT grant permission
+to use, copy, reproduce, modify, distribute, sublicense, sell, rent,
+lease, publish, host, mirror, or otherwise exploit the Software.
+
+3. PROHIBITED USE
+
+Without prior written permission from the copyright holder, it is strictly
+prohibited to:
+
+a) Copy the Software or any part of the Software.
+
+b) Download, reproduce, duplicate, or redistribute the Software or any
+   substantial part of it for any purpose other than temporary personal
+   inspection.
+
+c) Use the Software or any part of it in another project, website,
+   application, game, server, service, script, program, bot, product,
+   or commercial or non-commercial system.
+
+d) Integrate any portion of the Software into another software project.
+
+e) Modify, adapt, translate, refactor, rewrite, or create derivative
+   works based on the Software.
+
+f) Publish, upload, mirror, or otherwise make the Software or any part
+   of it available on another GitHub repository, GitLab repository,
+   Bitbucket repository, website, forum, archive, file-sharing service,
+   Discord server, Telegram channel, or any other platform.
+
+g) Sell, resell, rent, lease, sublicense, license, transfer, distribute,
+   or otherwise provide the Software or any part of it to another person.
+
+h) Use the Software as a basis for a competing product, service,
+   website, application, script, system, or project.
+
+i) Remove, alter, hide, or replace copyright notices, license notices,
+   author information, credits, watermarks, or other ownership notices.
+
+j) Claim or imply that the Software or any part of it was created,
+   developed, authored, or owned by another person or organization.
+
+k) Present modified or unmodified portions of the Software as one's own
+   original work.
+
+l) Use the Software for commercial purposes or to obtain any financial,
+   advertising, promotional, operational, or other benefit.
+
+m) Use the Software in paid or monetized services, products, websites,
+   servers, applications, communities, or projects.
+
+n) Use the Software to provide services to third parties without prior
+   written authorization.
+
+4. DERIVATIVE WORKS
+
+Any modification, adaptation, translation, restructuring, refactoring,
+partial rewrite, or other work substantially based on the Software shall
+be considered a derivative work.
+
+Creating a derivative work does not transfer ownership of the original
+Software.
+
+Derivative works may not be distributed, published, sold, licensed,
+commercialized, or otherwise made available without prior written
+permission from the copyright holder.
+
+5. PARTIAL COPYING
+
+The restrictions of this license apply even if only a portion of the
+Software is copied or used.
+
+Copying a small number of files, functions, classes, algorithms, scripts,
+components, or other substantial elements does not eliminate the
+requirements of this license.
+
+Changing variable names, formatting, comments, function names, file names,
+structure, or other superficial elements does not constitute independent
+creation when the underlying code or substantially similar implementation
+has been copied or derived from the Software.
+
+6. REVERSE ENGINEERING AND RECREATION
+
+To the extent permitted by applicable law, reverse engineering,
+decompilation, disassembly, extraction, or reconstruction of the Software
+for the purpose of reproducing its functionality, structure, code,
+algorithms, implementation, or other protected elements is prohibited.
+
+Creating a substantially similar implementation based substantially on
+the protected source code, structure, architecture, or implementation of
+the Software is prohibited without prior written permission.
+
+7. AI, MACHINE LEARNING AND AUTOMATED SYSTEMS
+
+Without prior written permission, the Software may not be:
+
+a) used as training data for artificial intelligence or machine learning
+   models;
+
+b) included in datasets used to train, fine-tune, evaluate, benchmark,
+   or improve AI systems;
+
+c) submitted in bulk or substantially to AI coding assistants or
+   automated code-generation systems for the purpose of reproducing,
+   transforming, or generating derivative code;
+
+d) used to create a substantially similar replacement, clone, or
+   derivative implementation;
+
+e) systematically scraped, indexed, archived, or collected for the
+   purpose of reproducing or exploiting the Software.
+
+This clause does not attempt to restrict rights that cannot legally be
+restricted under applicable law.
+
+8. AUTOMATED COPYING AND SCRAPING
+
+Automated downloading, scraping, mirroring, crawling, bulk copying,
+archiving, or extraction of the Software or repository contents for
+purposes other than ordinary GitHub functionality and personal inspection
+is prohibited without prior written permission.
+
+9. COMMERCIAL USE
+
+Any commercial use requires a separate written commercial license.
+
+Commercial use includes, but is not limited to:
+
+- selling the Software;
+- selling products containing the Software;
+- using the Software in paid services;
+- using the Software in monetized websites or applications;
+- using the Software in paid servers or communities;
+- using the Software to generate revenue;
+- using the Software for a business;
+- providing services based on the Software to paying customers.
+
+10. PRIVATE USE
+
+Private or personal use of the Software is not automatically authorized.
+
+The fact that a person has obtained a copy of the Software does not grant
+that person permission to use the Software in their own projects.
+
+Any use beyond viewing the publicly available repository requires prior
+written permission unless expressly permitted by applicable law.
+
+11. DISTRIBUTION
+
+No person may distribute the Software or any substantial portion of it.
+
+This includes, but is not limited to:
+
+- uploading it to another repository;
+- sending it to third parties;
+- publishing it on websites;
+- attaching it to downloadable packages;
+- distributing it through Discord or Telegram;
+- including it in another software package;
+- publishing modified versions;
+- publishing screenshots or excerpts for the purpose of enabling others
+  to reproduce the Software.
+
+12. AUTHORIZATION
+
+Permission to use the Software must be granted explicitly and in writing
+by the copyright holder.
+
+Silence, failure to respond, public availability, GitHub visibility,
+comments, discussions, issues, forks, stars, or any other GitHub activity
+must not be interpreted as permission.
+
+Oral statements or informal communications should not be considered a
+license unless confirmed in writing by the copyright holder.
+
+13. REVOCATION
+
+Any permission granted under a separate agreement may be revoked in
+accordance with the terms of that agreement or applicable law.
+
+Upon termination or revocation of a granted license, the recipient must
+cease all uses of the Software and, where legally required, delete
+unauthorized copies.
+
+14. VIOLATIONS
+
+Any unauthorized use, copying, modification, distribution, publication,
+sale, sublicensing, or other exploitation of the Software constitutes a
+violation of this license and may constitute copyright infringement or
+another violation of applicable law.
+
+The copyright holder reserves all rights to pursue available legal
+remedies against unauthorized use.
+
+Such remedies may include, where available under applicable law:
+
+- requests to remove infringing material;
+- platform takedown requests;
+- GitHub copyright reports;
+- demands to cease and desist;
+- claims for damages;
+- claims for profits or other monetary remedies where available;
+- injunctive or other equitable relief;
+- recovery of applicable legal costs and expenses where permitted by law.
+
+15. NO WARRANTY
+
+The Software is provided for viewing purposes only and is provided
+"AS IS", without warranties of any kind, to the maximum extent permitted
+by applicable law.
+
+The copyright holder shall not be liable for damages arising from
+unauthorized use of the Software.
+
+16. THIRD-PARTY MATERIALS
+
+This license applies only to materials owned or controlled by the
+copyright holder.
+
+Third-party libraries, dependencies, assets, or components included in
+or referenced by the Software remain subject to their respective licenses.
+
+Nothing in this license overrides or restricts rights granted by a
+third-party license.
+
+17. GOVERNING LAW
+
+This license shall be interpreted in accordance with the applicable laws
+of the jurisdiction in which the copyright holder is entitled to enforce
+their intellectual property rights, subject to mandatory applicable law.
+
+18. CONTACT
+
+Requests for permission, commercial licensing, redistribution,
+collaboration, or other authorized use must be submitted to:
+
+Author: [YOUR NAME / NICKNAME]
+Contact: [YOUR EMAIL / DISCORD / OTHER CONTACT]
+
+19. FINAL PROVISION
+
+If any provision of this license is found to be invalid or unenforceable,
+the remaining provisions shall remain in effect to the maximum extent
+permitted by applicable law.
+
+No rights are granted except those expressly stated in this license.
 
 ALL RIGHTS RESERVED.
 
-Цей програмний код та всі матеріали цього репозиторію є
-інтелектуальною власністю автора.
-
-Без попереднього письмового дозволу автора ЗАБОРОНЕНО:
-
-- копіювати код або його частини;
-- використовувати код або його частини у власних проєктах;
-- модифікувати та поширювати код;
-- публікувати код на інших ресурсах або репозиторіях;
-- продавати, перепродавати або передавати код третім особам;
-- використовувати код у комерційних або некомерційних проєктах;
-- видавати код або його частини за власну розробку;
-- видаляти або змінювати інформацію про авторство.
-
-Перегляд вихідного коду на GitHub дозволений виключно
-для ознайомлення.
-
-Будь-яке інше використання можливе лише за попередньою
-письмовою згодою автора.
-
-Порушення цих умов може бути підставою для вимоги
-припинити незаконне використання матеріалів та для
-застосування інших передбачених законом способів захисту.
-
-© 2026 [Charli Bellucci // Versace667677]. All rights reserved.
+Copyright (c) 2026 [Charli Bellucci // Versace667677]
